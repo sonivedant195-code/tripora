@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Production builds
+client/dist/
+client/.vite/
+
+# Environment files — NEVER commit real .env files
+.env
+server/.env
+client/.env
+client/.env.local
+client/.env.production
+
+# Logs
+*.log
+npm-debug.log*
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# Seed test artifacts
+server/test_smoke.js
+
+# Netlify cache
+.netlify/
