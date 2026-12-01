@@ -1,5 +1,5 @@
 [build]
-  command = "npm run install:all && npm run build"
+  command = "npm install --prefix server && npm install && npm run build"
   publish = "client/dist"
   functions = "netlify/functions"
 
@@ -17,5 +17,7 @@
   status = 200
 
 [functions]
-  node_bundler = "esbuild"
   external_node_modules = ["mongoose", "bcryptjs", "mongodb-memory-server"]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+  included_files = ["server/**"]
