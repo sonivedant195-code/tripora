@@ -4,7 +4,7 @@ const roomSchema = new mongoose.Schema({
   roomType: {
     type: String,
     required: true,
-    enum: ['Deluxe King Room', 'Executive Suite', 'Standard Queen Room', 'Family Luxury Suite', 'Presidential Suite'],
+    trim: true,
     default: 'Deluxe King Room',
   },
   price: {
