@@ -1,5 +1,4 @@
 [build]
-  base    = "client"
   command = "npm run install:all && npm run build"
   publish = "client/dist"
   functions = "netlify/functions"
